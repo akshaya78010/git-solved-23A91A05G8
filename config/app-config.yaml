@@ -1,19 +1,18 @@
-# Production Application Configuration
 application:
   name: DevOpsSimulator
   version: 1.0.0
   environment: production
-
+  
 server:
   host: 0.0.0.0
   port: 8080
   ssl_enabled: true
-
+  
 logging:
   level: INFO
   format: json
-
-#Development configuration (enabled via environment variable)
+  
+# Development configuration (enabled via environment variable)
 development:
   enabled: false
   port: 3000
